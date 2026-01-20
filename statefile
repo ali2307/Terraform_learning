@@ -1,0 +1,11 @@
+State File
+=========
+
+Enterprise-grade one-line summary
+
+"The Terraform state file is Terraform's authoritative record of 'what I have bulit for you in the real world'".
+
+In Terraform Enterprise / HCP Terraform it becomes versioned,locked, auditable, encrypted-at-rest history - turning it from a dangerous local file into a safe, team- sacle source of truth
+
+
+----- Never commit terraform.tfstate to get in a team settings - iuse remote state instead  
